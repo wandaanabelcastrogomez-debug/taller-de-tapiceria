@@ -1,0 +1,218 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Taller de tapicería</title>
+<meta name="claude:search" content="Curso interactivo en español para aprender tapicería. Tiene lecciones detalladas, ejercicios corregidos, ordenar pasos, prácticas de taller, proyectos guiados, calculadora de tela con plano de corte, presupuesto y glosario.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&display=swap">
+<style>
+/* Layout: índice + lección en columna. Color: terciopelo verde botella, hilo mostaza, lino frío. Firma: capitoné y pespunte. */
+:root{--bg:#eef0ec;--panel:#fbfcfa;--ink:#1c2421;--soft:#55635d;--line:#cdd4cd;--velvet:#1f5c4a;--on-velvet:#f4f8f4;--thread:#946200;--ok:#1d7340;--bad:#a92d2d;--hl:#dfe9e3;
+--display:'Young Serif',Georgia,serif;--body:'Figtree',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121917;--panel:#1a2321;--ink:#e7ede9;--soft:#a2b1aa;--line:#2f3d38;--velvet:#76c2a6;--on-velvet:#0e1b16;--thread:#e8b44c;--ok:#7bd69b;--bad:#ff9590;--hl:#22332d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121917;--panel:#1a2321;--ink:#e7ede9;--soft:#a2b1aa;--line:#2f3d38;--velvet:#76c2a6;--on-velvet:#0e1b16;--thread:#e8b44c;--ok:#7bd69b;--bad:#ff9590;--hl:#22332d;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.2;margin:0;text-wrap:balance}h1{font-size:clamp(1.8rem,4vw,2.5rem)}h2{font-size:1.35rem}h3{font-size:1.08rem}p{margin:0}
+.app{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;max-width:1150px;margin:auto;padding-block:20px 60px}
+aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);align-self:start;max-height:calc(100vh - 24px);overflow:auto}
+.brand{font:1.3rem var(--display);background:var(--velvet);color:var(--on-velvet);border-radius:14px;padding:18px 14px;
+background-image:radial-gradient(circle,rgba(0,0,0,.35) 3px,transparent 4px),radial-gradient(circle,rgba(0,0,0,.35) 3px,transparent 4px),linear-gradient(45deg,transparent 48%,rgba(0,0,0,.14) 50%,transparent 52%),linear-gradient(-45deg,transparent 48%,rgba(0,0,0,.14) 50%,transparent 52%);background-size:36px 36px,36px 36px,36px 36px,36px 36px;background-position:0 0,18px 18px,0 0,0 0}
+.bar{height:8px;background:var(--line);border-radius:4px;margin:12px 0 4px;overflow:hidden}.bar div{height:100%;background:var(--velvet);width:0}
+.small{font-size:.88rem;color:var(--soft)}
+nav ul{list-style:none;margin:8px 0;padding:0}nav a{display:flex;gap:8px;padding:5px 8px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:.95rem;line-height:1.4}nav a:hover,nav a[aria-current]{background:var(--hl)}nav a[aria-current]{font-weight:700}
+nav .n{width:1.6em;flex:none;color:var(--soft);font-variant-numeric:tabular-nums}nav h3{font-size:.9rem;color:var(--thread);margin-top:12px}
+#menu{display:none}
+main{display:flex;flex-direction:column;gap:18px;min-width:0;max-width:780px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.stitch{border:0;border-top:2px dashed var(--thread);width:100%;margin:0}
+ul,ol{margin:0;padding-left:22px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}th{font-size:.9rem;color:var(--soft)}
+.warn{border:2px dashed var(--thread);border-radius:12px;padding:12px 16px}
+button,input,select{font:600 .95rem var(--body);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;max-width:100%}
+input[type=number],input[type=text]{font-weight:400;width:100%;min-width:0}button{cursor:pointer}button:hover{border-color:var(--velvet)}
+button.main{background:var(--velvet);color:var(--on-velvet);border-color:var(--velvet)}
+:focus-visible{outline:3px solid var(--thread);outline-offset:2px}
+.opt{display:block;width:100%;text-align:left;font-weight:400;margin-top:6px}.opt.ok{border-color:var(--ok);border-width:2px}.opt.no{border-color:var(--bad);border-width:2px}
+.msg.ok{color:var(--ok);font-weight:700}.msg.no{color:var(--bad);font-weight:700}
+.order{list-style:none;padding:0}.order li{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:6px 8px;margin-top:6px}.order span{flex:1;min-width:0}.order button{padding:2px 10px}
+label.check{display:flex;gap:10px;align-items:flex-start}label.check input{margin-top:6px;flex:none;accent-color:var(--velvet)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pieces{display:flex;flex-direction:column;gap:8px}.piece{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr)) auto;gap:6px;align-items:end}.piece label,.form label{display:flex;flex-direction:column;font-size:.85rem;color:var(--soft);min-width:0}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}
+.big{font:2rem var(--display);color:var(--velvet);font-variant-numeric:tabular-nums}
+svg{max-width:100%;height:auto}
+.pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media (max-width:820px){.app{grid-template-columns:minmax(0,1fr);gap:14px}aside{position:static;max-height:none}#menu{display:block;width:100%;margin-top:8px}nav{display:none}nav.open{display:block}}
+@media (max-width:520px){.piece{grid-template-columns:repeat(3,minmax(0,1fr)) auto}.piece label:first-child{grid-column:1/-1}}
+</style>
+<div class="app"><aside>
+<div class="brand">Taller de tapicería</div>
+<div class="bar"><div id="bar"></div></div><div class="small" id="count"></div>
+<button id="menu" aria-expanded="false">Ver índice</button>
+<nav id="nav" aria-label="Índice"></nav></aside><main id="main"></main></div>
+<script>
+const ul=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+const tb=(head,rows)=>'<div class="scroll"><table><tr>'+head.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</table></div>';
+const p=t=>'<p>'+t+'</p>', h=t=>'<h3>'+t+'</h3>';
+function capas(){const c=[['Tela exterior','#1f5c4a','#fff'],['Guata (suaviza y redondea)','#f3f3ee','#1c2421'],['Espuma (comodidad)','#f0cf72','#1c2421'],['Lienzo o arpillera','#c2a77c','#1c2421'],['Cinchas o resortes (soporte)','#7a6450','#fff'],['Armazón de madera','#4a3426','#fff'],['Cambrai (cubre por debajo)','#1d1d1d','#fff']];
+return '<svg viewBox="0 0 420 '+c.length*38+'" role="img" aria-label="Capas de un asiento de arriba abajo">'+c.map((x,i)=>`<rect x="${10+i*3}" y="${i*38+2}" width="${400-i*6}" height="34" rx="${i<3?16:5}" fill="${x[1]}" stroke="#888"/><text x="210" y="${i*38+24}" text-anchor="middle" font-size="14" fill="${x[2]}">${x[0]}</text>`).join('')+'</svg>'}
+
+/* t:titulo, goal, body, prac: práctica, q: preguntas [texto,opciones,correcta,explicación], ord: pasos en orden correcto, num: [enunciado,respuesta,unidad,explicación] */
+const L=[
+{t:'Qué es la tapicería',goal:'Conocer el oficio y las partes de un mueble tapizado.',
+body:p('La tapicería es el oficio de <b>revestir, rellenar y restaurar</b> muebles y asientos. Un tapizado bien hecho debe ser cómodo, resistente y bonito.')+h('Especialidades')+ul(['<b>De muebles:</b> sillas, sillones, sofás, cabeceros.','<b>Automotriz:</b> asientos, puertas y techos de vehículos.','<b>Náutica:</b> materiales resistentes al sol y la humedad.','<b>Decorativa:</b> paneles de pared, cojines, bancos.'])+h('Las capas de un asiento (de arriba abajo)')+capas()+p('No todos los muebles tienen todas las capas. Una silla de comedor sencilla suele tener una tabla de madera, espuma, guata y tela.')+h('¿Retapizar o desechar?')+ul(['Vale la pena si el armazón es de <b>madera maciza</b> y está firme.','Revisa uniones flojas, grietas y agujeros de carcoma o insectos.','Repara la madera <b>antes</b> de tapizar.']),
+prac:['Elige una silla de tu casa y voltéala.','Identifica de qué material es la base y cómo está sujeta.','Presiona el asiento: anota si está hundido, duro o cómodo.','Dibuja las capas que crees que tiene.'],
+q:[['¿Qué capa da el soporte debajo de la espuma?',['La guata','Las cinchas o resortes','El cambrai'],1,'Cinchas y resortes sostienen el peso.'],['¿Para qué sirve la guata?',['Suavizar y redondear sobre la espuma','Sostener el peso','Unir la madera'],0,'La guata suaviza bordes y protege la tela del roce con la espuma.'],['¿Qué se revisa antes de retapizar?',['Solo el color de la tela','Que el armazón esté firme','La marca del mueble'],1,'Un armazón flojo arruina cualquier tapizado.']]},
+
+{t:'Herramientas',goal:'Saber qué herramienta usar en cada tarea.',
+body:tb(['Herramienta','Para qué sirve'],[['Grapadora manual o neumática','Fijar tela, guata y cinchas. La neumática cansa menos.'],['Quitagrapas o destapizador','Levantar grapas y tachuelas sin dañar la madera.'],['Alicate de punta o de corte','Extraer las grapas levantadas.'],['Martillo de tapicero','Cabeza fina, a menudo imantada, para sujetar tachuelas.'],['Mazo de goma o plástico','Golpear el destapizador.'],['Tensor de cinchas','Estirar las cinchas antes de graparlas.'],['Tijeras de tapicero','Cortar tela. Úsalas solo para tela.'],['Cuchillo eléctrico o cúter largo','Cortar espuma.'],['Cinta métrica, regla y tiza','Medir y marcar.'],['Agujas curvas y rectas largas','Coser a mano y hacer capitoné.'],['Máquina de coser resistente','Fundas, cojines y vivos.']])+h('Para empezar con poco presupuesto')+p('Grapadora manual, grapas de 8 a 10 mm, destornillador plano viejo (como quitagrapas), alicate, tijeras, cinta métrica y tiza.'),
+prac:['Haz una lista de las herramientas que ya tienes.','Practica con la grapadora en un retazo de madera: 20 grapas rectas y bien hundidas.','Saca esas 20 grapas sin astillar la madera.'],
+q:[['¿Con qué se estira una cincha?',['Con el tensor de cinchas','Con las tijeras','Con el mazo'],0,'El tensor da una tensión pareja.'],['¿Por qué no cortar papel con las tijeras de tela?',['Porque pierden el filo','Porque se oxidan','No importa'],0,'El papel desafila las tijeras y luego mastican la tela.'],['¿Qué aguja se usa donde no se puede pasar de lado a lado?',['Recta','Curva','Alfiler'],1,'La curva entra y sale por la misma cara.']]},
+
+{t:'Seguridad en el taller',goal:'Evitar cortes, golpes e intoxicaciones.',
+body:ul(['<b>Gafas de protección</b> al quitar grapas y clavar: saltan.','<b>Guantes</b> resistentes; las grapas viejas pueden estar oxidadas. Mantén al día la vacuna contra el tétanos.','<b>Mascarilla</b> al desmontar: hay polvo, moho y fibras.','<b>Pegamento en aerosol o de contacto:</b> solo con buena ventilación y lejos de llamas.','<b>Espuma y telas</b> arden con facilidad: nada de cigarros ni estufas cerca.','<b>Resortes bicónicos</b> tensados: no cortes las cuerdas de golpe; sujeta el resorte y libera poco a poco.','Grapadora: nunca apuntes a nadie; desconecta el aire antes de destrabarla.','Los muebles muy antiguos pueden tener materiales o pinturas peligrosas: ante la duda, consulta a un profesional.'])+h('Postura')+p('Trabaja con el mueble a la altura de la cintura, sobre caballetes o una mesa firme.'),
+prac:['Prepara un kit: gafas, guantes, mascarilla y botiquín.','Organiza un envase cerrado para las grapas retiradas.','Verifica que tu espacio tenga ventilación y luz.'],
+q:[['¿Dónde se usa el pegamento en aerosol?',['En un cuarto cerrado','En un lugar ventilado y sin llamas','Cerca de la estufa para que seque'],1,'Sus vapores son inflamables y dañinos.'],['¿Qué protege los ojos al desgrapar?',['Gafas de protección','Mascarilla','Guantes'],0,'Las grapas salen disparadas con facilidad.']]},
+
+{t:'Telas y materiales de cubierta',goal:'Elegir la tela correcta para cada uso.',
+body:tb(['Tela','Ventajas','Cuidado'],[['Algodón','Fresco, muchos colores','Se mancha y arruga'],['Lino','Elegante, resistente','Se arruga; se estira poco'],['Poliéster','Económico, resistente, fácil de limpiar','Puede formar bolitas'],['Microfibra','Suave, repele líquidos','Atrae pelos'],['Chenilla','Cálida y suave','Se puede enganchar'],['Terciopelo','Lujoso','Tiene dirección del pelo'],['Cuero','Muy duradero','Caro; sufre con el sol'],['Vinil o cuero sintético','Impermeable, fácil de limpiar','Da calor; puede pelarse']])+h('Resistencia al roce (Martindale)')+p('Indica cuántos ciclos de frotado soporta una tela. Pídelo al vendedor. Valores orientativos:')+tb(['Ciclos','Uso recomendado'],[['Menos de 10,000','Decorativo'],['10,000 a 15,000','Uso ligero'],['15,000 a 25,000','Uso diario en casa'],['25,000 a 30,000','Uso intenso en casa'],['Más de 30,000','Locales comerciales']])+h('Dirección de la tela')+p('En terciopelo, chenilla y estampados, todas las piezas deben cortarse en el <b>mismo sentido</b>, o se verán de distinto color. Marca una flecha en cada pieza.'),
+prac:['Consigue 3 retazos distintos.','Echa unas gotas de agua en cada uno y anota cuál absorbe.','Frota cada uno 50 veces con un paño y compara el desgaste.','Pasa la mano por un terciopelo en ambos sentidos y observa el cambio de tono.'],
+q:[['Sofá de uso diario con niños. ¿Qué eliges?',['Tela de 8,000 ciclos','Tela de 25,000 ciclos o más, fácil de limpiar','Seda'],1,'Se necesita resistencia y limpieza fácil.'],['¿Qué significa Martindale?',['El grosor','La resistencia al roce','El ancho del rollo'],1,'Mide ciclos de abrasión.'],['En terciopelo las piezas se cortan…',['En cualquier sentido','Todas en el mismo sentido','Alternando'],1,'El pelo refleja la luz según su dirección.']]},
+
+{t:'Espumas y rellenos',goal:'Escoger densidad y grosor adecuados.',
+body:p('La <b>densidad</b> (kg/m³) indica cuánto material tiene la espuma y se relaciona con su duración. La <b>firmeza</b> es lo dura que se siente. Son cosas distintas.')+tb(['Parte','Densidad orientativa','Grosor habitual'],[['Asiento de sofá','30 a 35 kg/m³ o más','10 a 15 cm'],['Silla de comedor','28 a 35 kg/m³','3 a 6 cm'],['Respaldo','18 a 25 kg/m³','5 a 10 cm'],['Cabecero','18 a 25 kg/m³','3 a 8 cm']])+h('Otros rellenos')+ul(['<b>Guata:</b> fibra de poliéster en lámina.','<b>Fibra suelta:</b> cojines blandos.','<b>Látex:</b> elástico y duradero.','<b>Crin, algodón, paja:</b> tapicería tradicional.'])+h('Cómo cortar')+ul(['Marca con plantilla y marcador.','Corta la espuma del asiento <b>1 cm más grande</b> que la base para que quede llena.','Mantén la hoja vertical y no la fuerces.']),
+prac:['Aprieta distintas espumas y ordénalas por firmeza.','Haz una plantilla de cartón de un asiento.','Corta un retazo cuadrado de 20 × 20 cm con bordes rectos.'],
+q:[['¿Qué densidad conviene para un asiento de sofá?',['12 kg/m³','30 kg/m³ o más','5 kg/m³'],1,'Una densidad baja se hunde pronto.'],['Densidad y firmeza son…',['Lo mismo','Propiedades distintas'],1,'Una espuma puede ser densa y blanda.']],
+num:[['La base de una silla mide 45 cm de ancho. ¿De qué ancho cortas la espuma, siguiendo la regla de 1 cm más?',46,'cm','45 + 1 = 46 cm.']]},
+
+{t:'Desmontar un mueble',goal:'Quitar el tapizado viejo sin perder información.',
+body:p('El tapizado viejo es tu <b>manual de instrucciones</b>. Si desmontas con orden, montar es mucho más fácil.')+ul(['Fotografía cada etapa, sobre todo esquinas y pliegues.','Numera las piezas y marca arriba, abajo, izquierda y derecha.','Guarda tornillos en bolsas etiquetadas.','Conserva la tela vieja: es tu <b>patrón</b>.','Levanta las grapas en la dirección de la veta para no astillar.']),
+prac:['Toma 6 fotos de una silla antes de tocarla.','Desmonta el asiento y numera las piezas.','Plancha la tela vieja y calca su contorno en papel.'],
+q:[['¿Para qué guardar la tela vieja?',['Como patrón de corte','Para limpiar','No sirve'],0,'Te da medidas y cortes exactos.']],
+ord:['Fotografiar el mueble','Separar el asiento del armazón','Quitar el cambrai de abajo','Quitar grapas y tela exterior','Retirar guata y espuma','Revisar y reparar el armazón']},
+
+{t:'Cinchas y resortes',goal:'Construir un soporte firme.',
+body:h('Cinchas')+p('Son bandas tejidas de yute o elásticas que se cruzan sobre el armazón.')+ul(['Dobla el extremo 2 o 3 cm y grapa a través del doblez, con 4 o 5 grapas.','Estira con el tensor y grapa en el lado opuesto.','Coloca primero todas en una dirección; luego <b>entrelaza</b> las otras.','Las cinchas elásticas se tensan según indique el fabricante, sin estirarlas al máximo.'])+h('Resortes')+ul(['<b>Zigzag:</b> comunes en sofás modernos; se fijan con grapas metálicas especiales.','<b>Bicónicos:</b> tradicionales; se cosen a las cinchas y se atan entre sí.','Si un resorte está roto, cámbialo por otro de la misma medida y calibre.']),
+prac:['Arma un marco de madera de 40 × 40 cm.','Coloca 3 cinchas en cada dirección, entrelazadas.','Presiona en el centro y comprueba que la tensión sea pareja.'],
+q:[['¿Cómo se cruzan las cinchas?',['Superpuestas sin entrelazar','Entrelazadas como un tejido','Solo en una dirección'],1,'El entrelazado reparte el peso.']],
+ord:['Doblar el extremo de la cincha','Graparla a un lado','Estirarla con el tensor','Graparla al lado opuesto','Cortar dejando 3 cm y doblar','Grapar el doblez']},
+
+{t:'Medir y calcular tela',goal:'Comprar la cantidad justa.',
+body:ul(['Mide cada pieza en su punto <b>más ancho y más largo</b>, pasando la cinta por las curvas.','Suma <b>5 cm por cada lado</b> para estirar y grapar (10 cm en total por medida).','En costuras, deja 1.5 cm de margen.','Los rollos de tapicería suelen medir <b>140 cm</b> de ancho. Confírmalo.','Añade 10 % por errores, y más si el estampado debe coincidir.'])+h('Ejemplo')+p('Asiento de 45 × 45 cm con 4 cm de grosor. Medida total por lado: 45 + grosor por ambos lados (8) + margen (10) = <b>63 cm</b>. En un rollo de 140 cm caben 2 piezas a lo ancho (126 cm). Para 4 sillas necesitas 2 filas de 63 cm = 126 cm; con 10 %, unos <b>1.40 m</b>.')+p('Usa la <a href="#calculadora">calculadora de tela</a> para tus proyectos.'),
+prac:['Mide una silla real y anota cada pieza.','Dibuja en papel cómo acomodarías las piezas en un ancho de 140 cm.','Compara tu dibujo con la calculadora.'],
+q:[['¿Cuánto se añade por lado para grapar?',['0 cm','Unos 5 cm','50 cm'],1,'Permite sujetar y tirar de la tela.']],
+num:[['Asiento de 40 cm de ancho, 3 cm de grosor y 5 cm de margen por lado. ¿Ancho a cortar?',56,'cm','40 + 3 + 3 + 5 + 5 = 56 cm.'],['Cada pieza mide 60 × 60 cm y el rollo 140 cm. ¿Cuántos centímetros de largo necesitas para 6 piezas, sin desperdicio extra?',180,'cm','Caben 2 a lo ancho, así que son 3 filas × 60 = 180 cm.']]},
+
+{t:'Tensar y grapar',goal:'Lograr una superficie lisa y esquinas limpias.',
+body:p('La regla de oro: <b>del centro hacia las esquinas y siempre en lados opuestos</b>.')+ul(['Coloca la tela centrada, con el hilo recto.','Pon una grapa en el centro de un lado; tira y grapa el lado opuesto.','Repite en los otros dos lados.','Avanza hacia las esquinas, alternando, con grapas cada 2 o 3 cm.','Tensa igual en todas partes; si aparece una arruga, quita grapas y corrige.'])+h('Esquinas')+ul(['<b>Redondeadas:</b> tira de la punta hacia el centro y reparte pliegues pequeños.','<b>Cuadradas:</b> mete un lado hacia dentro y dobla el otro encima, con un pliegue limpio.','Recorta el exceso para que no haga bulto.']),
+prac:['Tapiza un cartón grueso o tabla de 30 × 30 cm con espuma y tela.','Haz 2 esquinas redondeadas y 2 cuadradas.','Repítelo hasta que no queden arrugas.'],
+q:[['¿Dónde va la primera grapa?',['En una esquina','En el centro de un lado','En cualquier sitio'],1,'Desde el centro la tensión se reparte.']],
+ord:['Centrar la tela','Grapar el centro de un lado','Grapar el centro del lado opuesto','Grapar el centro de los otros dos lados','Avanzar hacia las esquinas','Doblar y fijar las esquinas','Recortar el sobrante']},
+
+{t:'Costura, cojines y vivos',goal:'Hacer fundas y cojines bien terminados.',
+body:ul(['Usa hilo de <b>poliéster o nailon resistente</b> y aguja gruesa para tapicería.','Margen de costura de 1.5 cm; marca piquetes para hacer coincidir las piezas.','Remata al inicio y al final con puntada hacia atrás.','El <b>vivo</b> es un cordón forrado con una tira de tela que refuerza y decora los bordes.','Para cojines con cremallera, ponla en la cara trasera o inferior.'])+h('Cojín con franja lateral')+p('Necesitas 2 tapas y 1 franja (boxing) cuyo largo sea el perímetro y cuyo ancho sea el grosor, más márgenes.'),
+prac:['Cose 5 líneas rectas de 30 cm a 1.5 cm del borde.','Forra 50 cm de cordón para hacer un vivo.','Confecciona un cojín de 40 × 40 cm.'],
+q:[['¿Qué es el vivo?',['Un cordón forrado en los bordes','Un tipo de grapa','Una espuma'],0,'Decora y protege la costura.']],
+num:[['Un cojín mide 50 × 40 cm. ¿Cuál es su perímetro, sin márgenes?',180,'cm','50 + 40 + 50 + 40 = 180 cm.']]},
+
+{t:'Acabados y capitoné',goal:'Terminar como un profesional.',
+body:ul(['<b>Cambrai:</b> tela fina negra grapada por debajo, con los bordes doblados.','<b>Galón:</b> cinta que oculta grapas visibles, pegada en caliente.','<b>Tachuelas decorativas:</b> marca las distancias antes de clavar.','<b>Capitoné:</b> botones hundidos que forman rombos.'])+h('Capitoné paso a paso')+ul(['Marca los botones al tresbolillo (filas alternas) en la tabla y perfora.','Marca los mismos puntos en la espuma y abre huecos.','En la tela, la distancia entre marcas es <b>algo mayor</b> que en la tabla, para que pueda hundirse y plegar. Haz primero una prueba.','Pasa la aguja larga, tira del hilo y fíjalo por detrás con grapas, empezando por el centro.','Acomoda cada pliegue en la misma dirección.']),
+prac:['Forra un botón.','Haz una muestra de capitoné con 5 botones en una tabla de 40 × 40 cm.','Coloca 10 tachuelas en línea recta y con igual separación.'],
+q:[['¿Dónde va el cambrai?',['Sobre el asiento','Por debajo del mueble','Dentro de la espuma'],1,'Tapa el interior y evita polvo.'],['En capitoné, las marcas de la tela respecto a las de la tabla están…',['Algo más separadas','Más juntas','Iguales'],0,'Esa holgura forma el volumen y los pliegues.']]},
+
+{t:'Proyecto: silla de comedor',goal:'Tu primer tapizado completo.',
+body:h('Materiales por silla')+ul(['Tela: un cuadrado aproximado de 65 × 65 cm para un asiento de 45 cm.','Espuma de 4 cm, densidad 30.','Guata, cambrai y grapas de 8 a 10 mm (según la madera).'])+p('Tiempo orientativo para principiante: 1 a 2 horas.'),
+prac:['Desatornilla el asiento.','Retira tela y espuma vieja.','Corta espuma 1 cm mayor que la base.','Coloca guata y tela; grapa del centro a las esquinas.','Grapa el cambrai.','Atornilla y revisa que no haya arrugas.'],
+q:[['¿Qué va entre la espuma y la tela?',['La guata','El cambrai','Las cinchas'],0,'La guata suaviza el acabado.']],
+ord:['Desatornillar el asiento','Retirar el tapizado viejo','Cortar la espuma','Colocar la guata','Grapar la tela','Grapar el cambrai','Atornillar el asiento']},
+
+{t:'Proyecto: cabecero de cama',goal:'Hacer una pieza decorativa desde cero.',
+body:h('Materiales (cama de 140 cm)')+ul(['Tablero de 145 × 60 cm, grosor 15 a 18 mm.','Espuma de 5 cm y guata.','Tela: 165 × 80 cm aproximadamente (se corta a lo largo del rollo; revisa si la tela permite girarla).','Herraje para colgar o patas.'])+p('Lija los bordes del tablero antes de empezar.'),
+prac:['Dibuja el diseño y sus medidas.','Pega la espuma al tablero.','Cubre con guata y grapa por detrás.','Coloca la tela del centro hacia las esquinas.','Forra la parte trasera y fija el herraje.'],
+q:[['¿Qué se hace con el tablero antes de tapizar?',['Lijar los bordes','Mojarlo','Nada'],0,'Los cantos afilados rompen la tela con el tiempo.']]},
+
+{t:'Presupuestar y vender',goal:'Cobrar un precio justo.',
+body:p('<b>Precio = materiales + mano de obra + gastos + ganancia.</b>')+ul(['Materiales: tela, espuma, guata, grapas, hilo.','Mano de obra: horas × tu tarifa.','Gastos: luz, transporte, desgaste de herramientas.','Ganancia: un porcentaje sobre el total.','Entrega un presupuesto escrito y pide un adelanto para materiales.','Fotografía el antes y el después: es tu mejor publicidad.'])+p('Usa la <a href="#presupuesto">hoja de presupuesto</a>.'),
+prac:['Calcula el costo real de tu proyecto de silla.','Pregunta precios en 2 tiendas de materiales.','Crea un álbum de antes y después.'],
+q:[['¿Qué falta en: materiales + gastos + ganancia?',['La mano de obra','El color','Nada'],0,'Tu tiempo también cuesta.']],
+num:[['Materiales 1,500, 4 horas a 300 cada una y 20 % de ganancia sobre el total de ambos. ¿Precio final?',3240,'','1,500 + 1,200 = 2,700; más 20 % = 3,240.']]}
+];
+const GLOS=[['Armazón','Estructura de madera o metal del mueble'],['Cambrai','Tela fina que cubre la parte inferior'],['Capitoné','Acolchado con botones hundidos'],['Cincha','Banda que sirve de soporte'],['Galón','Cinta decorativa que tapa grapas'],['Guata','Lámina de fibra que suaviza'],['Lienzo / arpillera','Tela fuerte sobre resortes o cinchas'],['Martindale','Prueba de resistencia al roce'],['Piquete','Pequeño corte o marca para alinear piezas'],['Vivo','Cordón forrado en las costuras'],['Yardas','1 yarda = 0.9144 metros']];
+
+let S={ok:{},prac:{},pc:[['Asiento de silla',63,63,4]],roll:140,extra:10,pre:{mat:1500,h:4,rate:300,other:200,gain:25}};
+try{Object.assign(S,JSON.parse(localStorage.getItem('tapiceria')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('tapiceria',JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s),main=$('#main'),nav=$('#nav');
+const keys=i=>[...(L[i].q||[]).map((_,j)=>i+'q'+j),...(L[i].num||[]).map((_,j)=>i+'n'+j),...(L[i].ord?[i+'o']:[])];
+const done=i=>keys(i).every(k=>S.ok[k]);
+function drawNav(r){
+  const n=L.filter((_,i)=>done(i)).length;
+  $('#bar').style.width=n/L.length*100+'%';$('#count').textContent=n+' de '+L.length+' lecciones aprobadas';
+  const a=(h,ic,t)=>`<li><a href="#${h}" ${r===h?'aria-current="page"':''}><span class="n">${ic}</span>${t}</a></li>`;
+  nav.innerHTML='<h3>Lecciones</h3><ul>'+L.map((l,i)=>a('leccion-'+(i+1),done(i)?'✓':i+1,l.t)).join('')+'</ul><h3>Herramientas</h3><ul>'+a('calculadora','→','Calculadora de tela')+a('presupuesto','→','Presupuesto')+a('glosario','→','Glosario')+'</ul>';
+}
+const shuffle=(n,seed)=>{const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=(seed*(i+3)*7+i)%(i+1);[a[i],a[j]]=[a[j],a[i]]}if(a.every((v,i)=>v===i))a.reverse();return a};
+
+function lesson(i){
+  const l=L[i],here='leccion-'+(i+1),mark=k=>{S.ok[k]=1;save();drawNav(here)};
+  main.innerHTML=`<div><div class="small">Lección ${i+1} de ${L.length}</div><h1>${l.t}</h1><p>${l.goal}</p></div><hr class="stitch">
+  <section class="card"><h2>Explicación</h2>${l.body}</section>
+  <section class="card"><h2>Práctica de taller</h2><p class="small">Hazla con tus manos y marca lo que completes.</p>${l.prac.map((t,j)=>`<label class="check"><input type="checkbox" id="c${j}" ${S.prac[i+'-'+j]?'checked':''}><span>${t}</span></label>`).join('')}</section>
+  <section class="card"><h2>Ejercicios</h2><div id="ex"></div></section>
+  <div class="pager">${i?`<button data-go="leccion-${i}">← Anterior</button>`:'<span></span>'}<button class="main" data-go="${i<L.length-1?'leccion-'+(i+2):'calculadora'}">${i<L.length-1?'Siguiente lección →':'Ir a la calculadora →'}</button></div>`;
+  l.prac.forEach((_,j)=>$('#c'+j).onchange=e=>{S.prac[i+'-'+j]=e.target.checked;save()});
+  const ex=$('#ex'),block=()=>{const d=document.createElement('div');d.style.marginBottom='18px';ex.appendChild(d);return d};
+  (l.q||[]).forEach((q,j)=>{const d=block();d.innerHTML=`<h3>${q[0]}</h3>${q[1].map((o,k)=>`<button class="opt" data-k="${k}">${o}</button>`).join('')}<p class="msg" aria-live="polite"></p>`;
+    d.querySelectorAll('button').forEach(b=>b.onclick=()=>{const g=+b.dataset.k===q[2],m=d.querySelector('.msg');d.querySelectorAll('button').forEach(x=>x.className='opt');b.className='opt '+(g?'ok':'no');m.className='msg '+(g?'ok':'no');m.textContent=g?'✓ Correcto. '+q[3]:'✗ No es esa. Inténtalo de nuevo.';if(g)mark(i+'q'+j)})});
+  (l.num||[]).forEach((n,j)=>{const d=block();d.innerHTML=`<h3>${n[0]}</h3><div class="row"><input type="number" id="n${j}" aria-label="Tu respuesta" style="width:140px">${n[2]}<button>Comprobar</button></div><p class="msg" aria-live="polite"></p>`;
+    d.querySelector('button').onclick=()=>{const g=Number(d.querySelector('input').value)===n[1],m=d.querySelector('.msg');m.className='msg '+(g?'ok':'no');m.textContent=g?'✓ Correcto. '+n[3]:'✗ Revisa el cálculo e inténtalo otra vez.';if(g)mark(i+'n'+j)}});
+  if(l.ord){const d=block();let o=shuffle(l.ord.length,i+1);
+    const draw=()=>{d.innerHTML=`<h3>Ordena los pasos</h3><ol class="order">${o.map((v,k)=>`<li><span>${k+1}. ${l.ord[v]}</span><button data-m="${k},-1" aria-label="Subir">↑</button><button data-m="${k},1" aria-label="Bajar">↓</button></li>`).join('')}</ol><div class="row" style="margin-top:8px"><button data-c>Comprobar orden</button></div><p class="msg" aria-live="polite"></p>`;
+      d.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{const [k,s]=b.dataset.m.split(',').map(Number),t=k+s;if(t<0||t>=o.length)return;[o[k],o[t]]=[o[t],o[k]];draw()});
+      d.querySelector('[data-c]').onclick=()=>{const good=o.filter((v,k)=>v===k).length,g=good===o.length,m=d.querySelector('.msg');m.className='msg '+(g?'ok':'no');m.textContent=g?'✓ ¡Orden correcto!':`✗ ${good} de ${o.length} pasos están en su lugar.`;if(g)mark(i+'o')}};draw()}
+}
+
+function pack(){
+  const W=+S.roll||0,list=[],bad=[];
+  S.pc.forEach(([n,w,l,c])=>{w=+w;l=+l;c=Math.floor(+c);if(!(w>0&&l>0&&c>0))return;if(w>W){bad.push(n||'Pieza');return}for(let k=0;k<Math.min(c,100);k++)list.push({n,w,l})});
+  list.sort((a,b)=>b.l-a.l||b.w-a.w);const rows=[];
+  list.forEach(x=>{let r=rows.find(r=>r.used+x.w<=W);if(!r){r={used:0,l:x.l,y:rows.reduce((s,r)=>s+r.l,0),items:[]};rows.push(r)}r.items.push({...x,x:r.used});r.used+=x.w});
+  return {W,rows,len:rows.reduce((s,r)=>s+r.l,0),bad};
+}
+function calc(){
+  main.innerHTML=`<div><h1>Calculadora de tela</h1><p>Escribe cada pieza con los márgenes ya incluidos, en centímetros. Las piezas no se giran, para respetar la dirección de la tela.</p></div>
+  <section class="card"><div class="pieces" id="pcs"></div><div class="row"><button id="add">Añadir pieza</button></div>
+  <div class="form"><label>Ancho del rollo (cm)<input type="number" id="roll" value="${S.roll}"></label><label>Extra por errores (%)<input type="number" id="extra" value="${S.extra}"></label></div></section>
+  <section class="card" aria-live="polite"><div id="res"></div></section>`;
+  const out=()=>{save();const {W,rows,len,bad}=pack(),m=len*(1+(+S.extra||0)/100)/100,buy=Math.ceil(m*10-1e-9)/10;
+    $('#res').innerHTML=(bad.length?`<p class="msg no">No caben en el ancho del rollo: ${bad.map(esc).join(', ')}. Divide la pieza o usa un rollo más ancho.</p>`:'')+`<p>Debes comprar</p><p class="big">${buy.toFixed(1)} m</p><p class="small">≈ ${(buy/0.9144).toFixed(1)} yardas. Largo del plano de corte: ${len} cm.</p>`+
+    (rows.length&&W>0?`<h3>Plano de corte</h3><svg viewBox="-2 -2 ${W+4} ${len+4}" style="width:100%;max-height:420px" role="img" aria-label="Plano de corte"><rect width="${W}" height="${len}" fill="var(--hl)" stroke="var(--line)"/>${rows.map(r=>r.items.map(x=>`<rect x="${x.x+1}" y="${r.y+1}" width="${x.w-2}" height="${x.l-2}" fill="var(--panel)" stroke="var(--thread)" stroke-width="1.2" stroke-dasharray="4 3"/><text x="${x.x+x.w/2}" y="${r.y+x.l/2}" text-anchor="middle" font-size="${Math.max(4,Math.min(x.w/9,x.l/4,9))}" fill="var(--ink)">${x.w}×${x.l} ↑</text>`).join('')).join('')}</svg>`:'')};
+  const draw=()=>{$('#pcs').innerHTML=S.pc.map((x,k)=>`<div class="piece">${['Nombre','Ancho','Largo','Cantidad'].map((t,f)=>`<label>${t}<input id="p${k}_${f}" data-k="${k}" data-f="${f}" type="${f?'number':'text'}" min="0"></label>`).join('')}<button data-del="${k}" aria-label="Quitar pieza">✕</button></div>`).join('');
+    S.pc.forEach((x,k)=>x.forEach((v,f)=>$(`#p${k}_${f}`).value=v));
+    $('#pcs').querySelectorAll('input').forEach(e=>e.oninput=()=>{S.pc[e.dataset.k][e.dataset.f]=e.value;out()});
+    $('#pcs').querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{S.pc.splice(+b.dataset.del,1);draw();out()})};
+  $('#add').onclick=()=>{S.pc.push(['Respaldo',50,40,1]);draw();out()};
+  $('#roll').oninput=e=>{S.roll=e.target.value;out()};$('#extra').oninput=e=>{S.extra=e.target.value;out()};
+  draw();out();
+}
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function budget(){
+  const F=[['mat','Materiales'],['h','Horas de trabajo'],['rate','Precio por hora'],['other','Otros gastos'],['gain','Ganancia (%)']];
+  main.innerHTML=`<div><h1>Presupuesto</h1><p>Usa tu moneda. Los números iniciales son solo un ejemplo.</p></div><section class="card"><div class="form">${F.map(f=>`<label>${f[1]}<input type="number" min="0" id="${f[0]}" value="${esc(S.pre[f[0]])}"></label>`).join('')}</div></section><section class="card" aria-live="polite"><div id="res"></div></section>`;
+  const f=v=>v.toLocaleString('es-DO',{maximumFractionDigits:2});
+  const out=()=>{const x=S.pre,work=x.h*x.rate,sub=+x.mat+work+ +x.other,g=sub*x.gain/100;$('#res').innerHTML=tb(['Concepto','Importe'],[['Materiales',f(+x.mat)],['Mano de obra',f(work)],['Otros gastos',f(+x.other)],['Ganancia',f(g)]])+`<p>Precio al cliente</p><p class="big">${f(sub+g)}</p>`;save()};
+  F.forEach(([k])=>$('#'+k).oninput=e=>{S.pre[k]=e.target.value;out()});out();
+}
+function glos(){main.innerHTML=`<h1>Glosario</h1><section class="card">${tb(['Término','Significado'],GLOS)}</section>`}
+function route(){
+  const r=location.hash.slice(1),m=r.match(/^leccion-(\d+)$/);let cur=r;
+  if(r==='calculadora')calc();else if(r==='presupuesto')budget();else if(r==='glosario')glos();
+  else{const i=m&&L[m[1]-1]?m[1]-1:0;cur='leccion-'+(i+1);lesson(i)}
+  drawNav(cur);nav.classList.remove('open');$('#menu').setAttribute('aria-expanded','false');
+}
+addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+main.addEventListener('click',e=>{const g=e.target.dataset.go;if(g)location.hash=g});
+$('#menu').onclick=e=>e.target.setAttribute('aria-expanded',nav.classList.toggle('open'));
+route();
+</script>
+
+</body></html>
